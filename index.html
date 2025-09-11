@@ -1,57 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Basic Calculator</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="calculator" aria-label="Basic Calculator">
-    <!-- Display Screen -->
-    <input
-      id="display"
-      class="display"
-      type="text"
-      value=""
-      placeholder="0"
-      aria-live="polite"
-      readonly
-    />
 
-    <!-- Buttons in proper calculator order (like demo) -->
-    <div class="keys" role="group" aria-label="Calculator keys">
-      <!-- Row 1 -->
-      <button class="btn btn-func" data-action="clear">C</button>
-      <button class="btn btn-func" data-action="backspace">⌫</button>
-      <button class="btn btn-op" data-value="/">÷</button>
-      <button class="btn btn-op" data-value="*">×</button>
+  <!-- Header -->
+  <header>
+    <div class="logo">Personal Portfolio</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
-      <!-- Row 2 -->
-      <button class="btn" data-value="7">7</button>
-      <button class="btn" data-value="8">8</button>
-      <button class="btn" data-value="9">9</button>
-      <button class="btn btn-op" data-value="-">−</button>
-
-      <!-- Row 3 -->
-      <button class="btn" data-value="4">4</button>
-      <button class="btn" data-value="5">5</button>
-      <button class="btn" data-value="6">6</button>
-      <button class="btn btn-op" data-value="+">+</button>
-
-      <!-- Row 4 -->
-      <button class="btn" data-value="1">1</button>
-      <button class="btn" data-value="2">2</button>
-      <button class="btn" data-value="3">3</button>
-      <button class="btn btn-eq" data-action="equals">=</button>
-
-      <!-- Row 5 -->
-      <button class="btn span-2" data-value="0">0</button>
-      <button class="btn" data-value=".">.</button>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Hi, I'm <span></span>NIKHAT UL AYEEN</h1>
+      <h2>Intern | Web Development</h2>
+      <p>Currently doing an internship and building projects with HTML & CSS to grow as a web development.</p>
+      <div class="buttons">
+        <a href="#projects" class="btn primary">View Work</a>
+        <a href="#contact" class="btn secondary">Contact</a>
+      </div>
     </div>
-  </main>
+    <div class="hero-img">
+      <img src="nikhat img.jpeg" alt="My Image">
+    </div>
+  </section>
 
-  <script src="script.js"></script>
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi, I'm Nikhat Ul Ayeen . I'm learning web development and enjoy building simple, responsive websites.  
+    My goal is to improve my skills and grow into a strong frontend developer.</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML / CSS</li>
+      <li>JAVASCRIPT</li>
+      <li>EXCEL</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>  
+    <div class="project">
+      <h3>ONLNE LIBRARY MANAGEMENT SYSTEM</h3>
+      <p>Developed as part of a college group project ,focused on managing a digital library. 
+           Features Like Book inventory, user registration/login, issue and aerturn tracking etc. 
+           Technologies Used  JAVASCRIPT, HTML, CSS, MySQ.</p>
+    </div>
+    <div class="project">
+      <h3>ONLINE FOOD ORDERING SYSTEM</h3>
+      <p>Developed as part of a college group project focused on creating an online food ordering platform. 
+        Features Like Menu browsing, cart management, order tracking, payment integration. 
+        Technologies Used  JAVASCRIPT, HTML, CSS, MySQL. </p>
+    </div>
+  </section>
+ 
+  <!-- Resume -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <a href="nikhat resume.pdf" target="_blank" class="btn primary">View Resume</a>
+    <a href="nikhat resume.pdf" download class="btn secondary">Download Resume</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:nikhatulayeen12@gmail.com">nikhatulayeen12@gmail.com</a></p>
+    <p>Phone: +91 7348984951</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/nikhat-ul-ayeen-430951282"target="_blank">https://www.linkedin.com/in/nikhat-ul-ayeen-430951282</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 NIKHAT UL AYEEN . All Rights Reserved.</p>
+  </footer>
+
 </body>
 </html>
-
